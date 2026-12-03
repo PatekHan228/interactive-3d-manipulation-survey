@@ -51,9 +51,9 @@ A model of a gripper finger must capture where it touches the object. A model of
 
 ## Method timeline
 
-[![Two-row timeline of interactive 3D modeling methods from 2015 to 2026, grouped by the kind of model each method produces.](figures/method-timeline.png)](figures/method-timeline.png)
+[![Vertical timeline from 2015 to 2026, with years on the central axis and modeling methods grouped on either side.](figures/method-timeline.png)](figures/method-timeline.png)
 
-**Figure 2. Interactive 3D modeling for manipulation, 2015–2026.** Read each row from left to right. Colors and symbols identify modeling outputs. The bottom strip compares what three world models predict for action planning.
+**Figure 2. Interactive 3D modeling for manipulation, 2015–2026.** Follow the years down the central axis. On either side, colors and symbols group methods by what they produce. The bottom panel compares the predictions used for planning in DINO-WM, PointWorld, and 3DPWM.
 
 ## Modeling methods
 
