@@ -41,7 +41,7 @@ A model of a gripper finger must capture where it touches the object. A model of
 - [How robots use the models](#how-robots-use-the-models)
   - [World models for action selection](#world-models-for-action-selection)
   - [Demonstrations and policy evaluation](#demonstrations-and-policy-evaluation)
-- [Bibliography and data](#bibliography-and-data)
+
 
 ## Method timeline
 
@@ -138,18 +138,4 @@ A model of a gripper finger must capture where it touches the object. A model of
 
 [Full paper titles and reading notes](methods/policy-evaluation.md)
 
-## Bibliography and data
 
-- [Full survey bibliography (BibTeX)](references.bib) for citation managers and LaTeX.
-- [Method catalog (CSV)](catalog.csv) with categories, publication details, resource links, and BibTeX keys.
-
-Entries within each group are ordered by the year of the cited edition, newest first. To suggest a correction or an author resource, open an issue or pull request with the paper title and a primary source.
-
-<details>
-<summary>Figure sources and credits</summary>
-
-**Figure 1** includes details from [PhysTwin Fig. 3](https://openaccess.thecvf.com/content/ICCV2025/html/Jiang_PhysTwin_Physics-Informed_Reconstruction_and_Simulation_of_Deformable_Objects_from_Videos_ICCV_2025_paper.html), [ACDC Fig. 9](https://proceedings.mlr.press/v270/dai25a.html), [DINO-WM Fig. 8](https://proceedings.mlr.press/v267/zhou25t.html).
-
-**Figure 2** includes details from [AutoConnect Fig. 1a](https://studios.disneyresearch.com/2015/11/04/autoconnect-computational-design-of-3d-printable-connectors/), [Fit2Form Fig. 2c](https://proceedings.mlr.press/v155/ha21b.html), [Ditto Fig. 4](https://openaccess.thecvf.com/content/CVPR2022/html/Jiang_Ditto_Building_Digital_Twins_of_Articulated_Objects_From_Interaction_CVPR_2022_paper.html), [ProcTHOR Fig. 11](https://proceedings.neurips.cc/paper_files/paper/2022/file/27c546ab1e4f1d7d638e6a8dfbad9a07-Paper-Conference.pdf), [PAC-NeRF Fig. 4](https://openreview.net/pdf?id=tVkrbkz42vc), [CAGE Fig. 4](https://openaccess.thecvf.com/content/CVPR2024/html/Liu_CAGE_Controllable_Articulation_GEneration_CVPR_2024_paper.html), [PhyScene Fig. 1](https://openaccess.thecvf.com/content/CVPR2024/html/Yang_PhyScene_Physically_Interactable_3D_Scene_Synthesis_for_Embodied_AI_CVPR_2024_paper.html), [PhysTwin Fig. 4](https://openaccess.thecvf.com/content/ICCV2025/html/Jiang_PhysTwin_Physics-Informed_Reconstruction_and_Simulation_of_Deformable_Objects_from_Videos_ICCV_2025_paper.html), [SAGE Fig. 6](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_SAGE_Scalable_Agentic_3D_Scene_Generation_for_Embodied_AI_CVPR_2026_paper.html), [SimFoundry Fig. F.3b](https://arxiv.org/abs/2606.28276). The CAGE inset is a crop of [project artwork](https://3dlg-hcvc.github.io/cage/static/images/cond_graph_subset.png) by Jiayi Liu, Hou In Ivan Tam, Ali Mahdavi-Amiri and Manolis Savva. The crop is available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-
-</details>
