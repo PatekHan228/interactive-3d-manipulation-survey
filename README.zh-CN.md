@@ -41,7 +41,7 @@
 - [机器人如何使用模型](#机器人如何使用模型)
   - [用于动作选择的世界模型](#用于动作选择的世界模型)
   - [示范生成与策略评测](#示范生成与策略评测)
-- [文献与数据](#文献与数据)
+
 
 ## 方法时间线
 
@@ -138,18 +138,4 @@
 
 [完整题名与阅读提示（英文）](methods/policy-evaluation.md)
 
-## 文献与数据
 
-- [完整参考文献（BibTeX）](references.bib)，可导入 Zotero、JabRef 或 LaTeX。
-- [方法索引（CSV）](catalog.csv)，含类别、年份、论文链接、作者资源及 BibTeX 键。
-
-各类内按所引版本的年份倒序排列。欢迎通过 Issue 或 Pull Request 提交勘误或补充作者资源，请附论文题目及一手来源。
-
-<details>
-<summary>插图素材来源</summary>
-
-**图 1** 的局部示例取自 [PhysTwin 图 3](https://openaccess.thecvf.com/content/ICCV2025/html/Jiang_PhysTwin_Physics-Informed_Reconstruction_and_Simulation_of_Deformable_Objects_from_Videos_ICCV_2025_paper.html)、[ACDC 图 9](https://proceedings.mlr.press/v270/dai25a.html)、[DINO-WM 图 8](https://proceedings.mlr.press/v267/zhou25t.html)。
-
-**图 2** 的局部示例取自 [AutoConnect 图 1a](https://studios.disneyresearch.com/2015/11/04/autoconnect-computational-design-of-3d-printable-connectors/)、[Fit2Form 图 2c](https://proceedings.mlr.press/v155/ha21b.html)、[Ditto 图 4](https://openaccess.thecvf.com/content/CVPR2022/html/Jiang_Ditto_Building_Digital_Twins_of_Articulated_Objects_From_Interaction_CVPR_2022_paper.html)、[ProcTHOR 图 11](https://proceedings.neurips.cc/paper_files/paper/2022/file/27c546ab1e4f1d7d638e6a8dfbad9a07-Paper-Conference.pdf)、[PAC-NeRF 图 4](https://openreview.net/pdf?id=tVkrbkz42vc)、[CAGE 图 4](https://openaccess.thecvf.com/content/CVPR2024/html/Liu_CAGE_Controllable_Articulation_GEneration_CVPR_2024_paper.html)、[PhyScene 图 1](https://openaccess.thecvf.com/content/CVPR2024/html/Yang_PhyScene_Physically_Interactable_3D_Scene_Synthesis_for_Embodied_AI_CVPR_2024_paper.html)、[PhysTwin 图 4](https://openaccess.thecvf.com/content/ICCV2025/html/Jiang_PhysTwin_Physics-Informed_Reconstruction_and_Simulation_of_Deformable_Objects_from_Videos_ICCV_2025_paper.html)、[SAGE 图 6](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_SAGE_Scalable_Agentic_3D_Scene_Generation_for_Embodied_AI_CVPR_2026_paper.html)、[SimFoundry 图 F.3b](https://arxiv.org/abs/2606.28276)。其中 CAGE 小图裁自 Jiayi Liu、Hou In Ivan Tam、Ali Mahdavi-Amiri 和 Manolis Savva 的[项目原图](https://3dlg-hcvc.github.io/cage/static/images/cond_graph_subset.png)，裁剪部分按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 提供。
-
-</details>
