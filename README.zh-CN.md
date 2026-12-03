@@ -1,4 +1,20 @@
-# 面向机器人操作的可交互三维生成
+<div align="center">
+  <h1 align="center"><a href="#引言">面向机器人操作的可交互三维生成综述</a></h1>
+  <p align="center">Patek Han · Philip Niu · Sylvie Pan · Yang Wang</p>
+  <p align="center">
+    <a href="references.bib"><img src="https://img.shields.io/badge/References-BibTeX-4c1" alt="Survey bibliography in BibTeX"></a>
+    <a href="https://github.com/PatekHan228/interactive-3d-manipulation-survey/commits/main/"><img src="https://img.shields.io/github/last-commit/PatekHan228/interactive-3d-manipulation-survey?color=4c1" alt="Last commit"></a>
+    <a href="https://github.com/PatekHan228/interactive-3d-manipulation-survey/pulls"><img src="https://img.shields.io/badge/PRs-welcome-orange" alt="Pull requests welcome"></a>
+    <a href="https://github.com/PatekHan228/interactive-3d-manipulation-survey/stargazers"><img src="https://img.shields.io/github/stars/PatekHan228/interactive-3d-manipulation-survey?style=social" alt="GitHub stars"></a>
+    <a href="https://github.com/PatekHan228/interactive-3d-manipulation-survey/forks"><img src="https://img.shields.io/github/forks/PatekHan228/interactive-3d-manipulation-survey?style=social" alt="GitHub forks"></a>
+  </p>
+</div>
+
+这个仓库收录了**面向机器人操作的可交互三维生成**领域的论文与代码。内容涵盖面向抓取与装配的形状设计、可动部件与物理行为重建，以及场景与任务生成。我们也梳理了机器人如何用这些模型选择动作、采集示范和评测策略。
+
+### ⭐ 给我们一颗星 ⭐
+
+如果这份综述帮你找到了论文，或方便了你比较方法，欢迎为仓库点一颗星。也欢迎通过 [GitHub Issues](https://github.com/PatekHan228/interactive-3d-manipulation-survey/issues) 推荐论文或提交勘误。
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [浏览方法](#建模方法)
 

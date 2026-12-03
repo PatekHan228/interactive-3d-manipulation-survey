@@ -1,4 +1,20 @@
-# Interactive 3D Generation for Robotic Manipulation
+<div align="center">
+  <h1 align="center"><a href="#introduction">Interactive 3D Generation for Robotic Manipulation</a></h1>
+  <p align="center">Patek Han · Philip Niu · Sylvie Pan · Yang Wang</p>
+  <p align="center">
+    <a href="references.bib"><img src="https://img.shields.io/badge/References-BibTeX-4c1" alt="Survey bibliography in BibTeX"></a>
+    <a href="https://github.com/PatekHan228/interactive-3d-manipulation-survey/commits/main/"><img src="https://img.shields.io/github/last-commit/PatekHan228/interactive-3d-manipulation-survey?color=4c1" alt="Last commit"></a>
+    <a href="https://github.com/PatekHan228/interactive-3d-manipulation-survey/pulls"><img src="https://img.shields.io/badge/PRs-welcome-orange" alt="Pull requests welcome"></a>
+    <a href="https://github.com/PatekHan228/interactive-3d-manipulation-survey/stargazers"><img src="https://img.shields.io/github/stars/PatekHan228/interactive-3d-manipulation-survey?style=social" alt="GitHub stars"></a>
+    <a href="https://github.com/PatekHan228/interactive-3d-manipulation-survey/forks"><img src="https://img.shields.io/github/forks/PatekHan228/interactive-3d-manipulation-survey?style=social" alt="GitHub forks"></a>
+  </p>
+</div>
+
+This repository accompanies our survey on **interactive 3D generation for robotic manipulation**. It covers the design of functional shapes, the reconstruction of articulated parts and physical behavior, and the generation of scenes and tasks. We also examine how robots use these models to select actions, collect demonstrations, and evaluate policies.
+
+### ⭐ Share us a ⭐
+
+If the survey helps you find a paper or compare methods, give the repository a star. You can also suggest a paper or submit a correction through [GitHub Issues](https://github.com/PatekHan228/interactive-3d-manipulation-survey/issues).
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [Browse methods](#modeling-methods)
 
