@@ -2,6 +2,12 @@
   <h1 align="center"><a href="#introduction">Interactive 3D Generation for Robotic Manipulation</a></h1>
   <p align="center">Patek Han · Philip Niu · Sylvie Pan · Yang Wang</p>
   <p align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/fortune-ai-dark.png">
+      <img src="assets/fortune-ai.png" width="153" height="33" alt="Fortune AI">
+    </picture>
+  </p>
+  <p align="center">
     <a href="references.bib"><img src="https://img.shields.io/badge/References-BibTeX-4c1" alt="Survey bibliography in BibTeX"></a>
     <a href="https://github.com/PatekHan228/interactive-3d-manipulation-survey/commits/main/"><img src="https://img.shields.io/github/last-commit/PatekHan228/interactive-3d-manipulation-survey?color=4c1" alt="Last commit"></a>
     <a href="https://github.com/PatekHan228/interactive-3d-manipulation-survey/pulls"><img src="https://img.shields.io/badge/PRs-welcome-orange" alt="Pull requests welcome"></a>
